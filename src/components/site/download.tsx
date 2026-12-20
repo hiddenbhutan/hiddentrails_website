@@ -2,6 +2,13 @@ import Image from "next/image";
 
 import waterfall from "@/assets/art/discovery.jpg";
 
+import { AppleLogo, GooglePlayLogo } from "./store-logos";
+
+const STORES = [
+  { name: "App Store", Logo: AppleLogo },
+  { name: "Google Play", Logo: GooglePlayLogo },
+];
+
 export function Download() {
   return (
     <section id="download" className="bg-forest-900 text-white">
@@ -13,10 +20,13 @@ export function Download() {
             the day it opens.
           </p>
           <ul className="mt-9 flex flex-wrap gap-3">
-            {["App Store", "Google Play"].map((store) => (
-              <li key={store} className="min-w-44 rounded-[var(--radius-md)] border border-white/35 px-5 py-3">
-                <span className="block text-sm text-white/75">Coming soon</span>
-                <span className="block text-lg font-bold">{store}</span>
+            {STORES.map(({ name, Logo }) => (
+              <li key={name} className="flex min-w-52 items-center gap-4 rounded-[var(--radius-md)] border border-white/35 px-5 py-3">
+                <Logo className="size-8 shrink-0" />
+                <span>
+                  <span className="block text-sm text-white/75">Coming soon</span>
+                  <span className="block text-lg leading-tight font-bold">{name}</span>
+                </span>
               </li>
             ))}
           </ul>
