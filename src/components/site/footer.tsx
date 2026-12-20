@@ -25,7 +25,7 @@ export function SiteFooter() {
         </div>
         <nav aria-label="Footer">
           <ul className="grid grid-cols-2 gap-x-12 font-semibold">
-            {[...NAV, { href: "/#download", label: "Coming soon" }, { href: "/credits", label: "Credits" }].map((n) => (
+            {[...NAV, { href: "/#download", label: "Coming soon" }, { href: "/credits", label: "Credits" }, { href: "/privacy", label: "Privacy" }, { href: "/terms", label: "Terms" }].map((n) => (
               <li key={n.href}>
                 <Link href={n.href} className="flex min-h-11 items-center hover:text-coral">
                   {n.label}
