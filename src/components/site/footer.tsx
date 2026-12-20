@@ -1,5 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 
+import dabtongHouse from "@/assets/art/dabtong-house-white.svg";
 import { NAV } from "@/lib/site";
 
 import { Brand } from "./header";
@@ -13,6 +15,13 @@ export function SiteFooter() {
           <p className="mt-4 max-w-[26em] text-white/75">
             Discover Bhutan’s trails, sacred places and hidden corners, one step at a time.
           </p>
+          <p className="mt-9 text-[0.95rem] text-white/75">Supported by</p>
+          <a
+            href="https://dabtonghouse.org/"
+            className="mt-1 inline-flex min-h-11 items-center py-2 opacity-90 transition-opacity hover:opacity-100"
+          >
+            <Image src={dabtongHouse} alt="Dabtong House" className="h-12 w-auto" />
+          </a>
         </div>
         <nav aria-label="Footer">
           <ul className="grid grid-cols-2 gap-x-12 font-semibold">
