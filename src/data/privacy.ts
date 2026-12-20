@@ -71,8 +71,8 @@ export const PRIVACY: LegalSection[] = [
     id: "visible",
     heading: "What other people can see",
     body: [
-      "Your name, username, profile photo and anything you post can be seen by others. Reviews, trail reports and wildlife sightings may be visible to people without an account. If you host or join a group hike, other users can see that you are going.",
-      "Photos you upload can be opened by anyone who has their link. A photo file may carry hidden details, such as where it was taken, so remove those first if you don’t want to share them.",
+      "Your name, username, profile photo and anything you post can be seen by others. Your username may be the first part of your email address. Reviews, trail reports and wildlife sightings may be visible to people without an account. If you host or join a group hike, other users can see that you are going.",
+      "Photos you upload can be opened by anyone who has their link. We remove hidden details from them, such as where they were taken.",
       "We don’t show other users your email address, emergency contacts, recorded routes or answers to the “About you” questions.",
     ],
   },
@@ -105,7 +105,7 @@ export const PRIVACY: LegalSection[] = [
     heading: "How long we keep it",
     body: [
       "We keep your account, hikes and posts for as long as you have an account. You can delete your own posts, comments, reviews and sightings at any time.",
-      "When you ask us to delete your account, we will delete it and the information linked to it within 30 days, including your routes, emergency contacts and uploaded photos. Feedback you sent may be kept without your name or account. Security records, and copies in backups, may stay for a limited time after that.",
+      "When you ask us to delete your account, we will delete it and the information linked to it within 30 days, including your routes, emergency contacts and uploaded photos. Feedback you sent may be kept without your name or account. We keep security records, such as sign-in attempts and IP addresses, and copies in backups for longer when we need them to protect the service.",
     ],
   },
   {

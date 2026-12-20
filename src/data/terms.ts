@@ -93,7 +93,7 @@ export const TERMS: LegalSection[] = [
     id: "ending",
     heading: "Ending your account",
     body: [
-      `You can stop using Hidden Trails at any time, and ask us to delete your account by writing to ${LEGAL_EMAIL}. We may suspend or close your account if you break these terms, or if we have to by law. Where we can, we will tell you why.`,
+      `You can stop using Hidden Trails at any time, and delete your account in the app or by writing to ${LEGAL_EMAIL}. We may suspend or close your account if you break these terms, or if we have to by law. Where we can, we will tell you why.`,
     ],
   },
   {

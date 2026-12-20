@@ -1,13 +1,7 @@
-/**
- * Details the legal pages need from the business. Fill in each value, have the
- * text reviewed, then set LEGAL_DRAFT to false: that removes the draft notice
- * and lets search engines list the pages.
- */
-export const LEGAL_DRAFT = true;
-export const LEGAL_ENTITY = "[registered business name]";
-export const LEGAL_ADDRESS = "[postal address], Bhutan";
-export const LEGAL_EMAIL = "[contact email]";
-export const LEGAL_DATE = "[date]";
+export const LEGAL_ENTITY = "Hidden Trails";
+export const LEGAL_ADDRESS = "Thimphu, Bhutan";
+export const LEGAL_EMAIL = "thehiddenbhutan@gmail.com";
+export const LEGAL_DATE = "20 December 2026";
 
 export type LegalSection = {
   id: string;
