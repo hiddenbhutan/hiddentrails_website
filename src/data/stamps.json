@@ -1,0 +1,218 @@
+[
+ {
+  "trailName": "Taktsang",
+  "title": "Taktsang · The Tiger's Nest",
+  "motif": "tiger",
+  "story": "To the cliff where Guru Rinpoche is said to have arrived on the back of a flying tigress.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Druk Path",
+  "title": "Druk Path · Road of the Thunder Dragon",
+  "motif": "druk",
+  "story": "The classic crossing from Paro to Thimphu over high passes and past turquoise lakes.",
+  "element": "wind",
+  "inkColor": "#3F5866",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Gangtey Trail",
+  "title": "Phobjikha · Valley of the Cranes",
+  "motif": "crane",
+  "story": "Through the glacial valley where black-necked cranes arrive from Tibet each winter.",
+  "element": "earth",
+  "inkColor": "#9A6A12",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Snowman Trek",
+  "title": "Snowman · Path of the Snow Lion",
+  "motif": "snow-lion",
+  "story": "Across Lunana and more than a dozen high passes; one of the hardest treks on Earth.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "legendary"
+ },
+ {
+  "trailName": "Cheri",
+  "title": "Cheri · Zhabdrung's First Monastery",
+  "motif": "goenpa",
+  "story": "To Cheri Goenpa, founded by Zhabdrung Ngawang Namgyal in 1620, the first monastery he built in Bhutan.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Dagala",
+  "title": "Dagala · The Thousand Lakes",
+  "motif": "lakes",
+  "story": "Across the Dagala range, a high plateau scattered with lakes.",
+  "element": "water",
+  "inkColor": "#2F6040",
+  "rarity": "rare"
+ },
+ {
+  "trailName": "Jomolhari Basecamp Trek",
+  "title": "Jangothang · Jomolhari Base Camp",
+  "motif": "jomolhari",
+  "story": "Up the Paro Chhu to Jangothang, the camp at the foot of Jomolhari.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "rare"
+ },
+ {
+  "trailName": "Owl Trek",
+  "title": "Owl Trek · Night Forest of Bumthang",
+  "motif": "owl",
+  "story": "Through old fir and rhododendron forest above Bumthang, where owls call at night.",
+  "element": "earth",
+  "inkColor": "#9A6A12",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Khamsum Yulley Namgyal Chorten Trail",
+  "title": "Khamsum Yulley Namgyal Chorten",
+  "motif": "chorten",
+  "story": "Up through the paddies of Punakha to a temple-chorten above the Mo Chhu.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Laya Trek",
+  "title": "Laya · Home of the Layaps",
+  "motif": "layap-hat",
+  "story": "Through takin country to Laya, where women wear the conical bamboo Layap hat.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "legendary"
+ },
+ {
+  "trailName": "Nyamed Zampa",
+  "title": "Nyamey Zam · The Old Bridge",
+  "motif": "bridge",
+  "story": "Across the Paro Chhu by the old covered bridge below the dzong.",
+  "element": "water",
+  "inkColor": "#2F6040",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Gangkar Puensum Trek",
+  "title": "Gangkar Puensum · The Unclimbed Peak",
+  "motif": "gangkar-peak",
+  "story": "Toward Gangkar Puensum (7,570 m), the highest unclimbed mountain on Earth.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "legendary"
+ },
+ {
+  "trailName": "Wangditse",
+  "title": "Wangditse Goenpa",
+  "motif": "goenpa",
+  "story": "A forest walk to Wangditse Goenpa, looking over Thimphu.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Royal Heritage Trek",
+  "title": "Royal Heritage · The Raven Crown",
+  "motif": "raven-crown",
+  "story": "Along the Bumthang–Trongsa route of the early Wangchuck kings, whose crown bears the raven.",
+  "element": "earth",
+  "inkColor": "#9A6A12",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Merak to Jomotshangkha Trek",
+  "title": "Merak–Sakteng · Land of the Brokpa",
+  "motif": "migoi",
+  "story": "Through the highlands of the semi-nomadic Brokpa and Sakteng Wildlife Sanctuary, said to shelter the migoi, Bhutan's yeti.",
+  "element": "wind",
+  "inkColor": "#3F5866",
+  "rarity": "rare"
+ },
+ {
+  "trailName": "Simtokha",
+  "title": "Simtokha · The Oldest Dzong",
+  "motif": "dzong",
+  "story": "To Simtokha Dzong, built by Zhabdrung Ngawang Namgyal in 1629 and often called Bhutan's oldest dzong.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Bumdra",
+  "title": "Bumdra · Cliffside Camp",
+  "motif": "cliff-temple",
+  "story": "Overnight on the cliffs above Taktsang, at a temple among the prayer flags.",
+  "element": "wind",
+  "inkColor": "#3F5866",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Rice Field Track",
+  "title": "Paro Rice Terraces",
+  "motif": "rice",
+  "story": "Through the red-rice paddies of the Paro valley.",
+  "element": "earth",
+  "inkColor": "#9A6A12",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Trans Bhutan Trail",
+  "title": "Trans Bhutan Trail · Way of the Garps",
+  "motif": "garp",
+  "story": "The ancient east–west route once run by the garps, the royal messengers, from Haa to Trashigang.",
+  "element": "earth",
+  "inkColor": "#9A6A12",
+  "rarity": "legendary"
+ },
+ {
+  "trailName": "Shomothang",
+  "title": "Shomothang Meadow",
+  "motif": "blue-poppy",
+  "story": "A high summer pasture where the blue poppy, Bhutan's national flower, blooms in the monsoon.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "common"
+ },
+ {
+  "trailName": "Singye Dra Hike",
+  "title": "Singye Dra · Lion's Cliff",
+  "motif": "snow-lion",
+  "story": "A short climb to the cliff of the lion above Paro.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Phajoding",
+  "title": "Phajoding · Hermitage above Thimphu",
+  "motif": "goenpa",
+  "story": "Meditation retreats high above Thimphu, linked to Phajo Drugom Zhigpo, who brought the Drukpa lineage to Bhutan.",
+  "element": "fire",
+  "inkColor": "#8E3F22",
+  "rarity": "uncommon"
+ },
+ {
+  "trailName": "Gangjula Trek",
+  "title": "Gangju La · Ice and Hot Springs",
+  "motif": "hot-spring",
+  "story": "Over the 5,150 m Gangju La, with a soak at Wachey Tshachu hot spring on the way down.",
+  "element": "sky",
+  "inkColor": "#1F4E8C",
+  "rarity": "legendary"
+ },
+ {
+  "trailName": "Sinchula 1",
+  "title": "Sinchu La",
+  "motif": "prayer-flags",
+  "story": "Over Sinchu La, an old foot route between Thimphu and Punakha.",
+  "element": "wind",
+  "inkColor": "#3F5866",
+  "rarity": "uncommon"
+ }
+]
