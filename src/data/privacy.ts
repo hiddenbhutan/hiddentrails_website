@@ -83,7 +83,8 @@ export const PRIVACY: LegalSection[] = [
       "We use these companies to run the service. They receive only what their part of it needs:",
       [
         "Supabase: our database, hosted in Singapore.",
-        "OVHcloud: the server that runs the app’s backend and stores uploaded photos, in Singapore.",
+        "OVHcloud: the server that runs the app’s backend, in Singapore.",
+        "Cloudflare: stores the photos you upload and delivers them to the app.",
         "Vercel: hosting for this website.",
         "Apple Maps on iPhone and Google Maps on Android: these draw the map, under Apple’s and Google’s own privacy policies.",
       ],
